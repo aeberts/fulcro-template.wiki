@@ -6,10 +6,13 @@ To create a datomic-based example todo application to learn [fulcro](https://git
 
 ## App Features
 
-### Tasks and projects
+* The application will be "single user" for now
+* All todos are associated with the primary user
+
+### Todos and Projects
 
 * Todos can have multiple child todos (limit TBD)
-* The user can create projects and todos belong to those projects
+* Users can create projects and todos belong to those projects
 * Todos can be moved to different projects
 * The user can create tags and attach tags to todo items
 * Todos can be assigned an expected time duration, and a day
